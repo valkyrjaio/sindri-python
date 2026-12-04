@@ -13,4 +13,4 @@ class SindriInfo:
     """Package version metadata, updated by the release workflow."""
 
     VERSION: Final[str] = "26.0.32"
-    VERSION_BUILD_DATE_TIME: Final[str] = "December 3 2026 08:39:42 MST"
+    VERSION_BUILD_DATE_TIME: Final[str] = "December 4 2026 14:23:16 MST"
