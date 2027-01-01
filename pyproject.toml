@@ -1,6 +1,6 @@
 [project]
 name = "valkyrja-sindri"
-version = "26.0.43"
+version = "26.0.44"
 description = "The Valkyrja Python framework build tool and application creator"
 readme = "README.md"
 license = "MIT"
