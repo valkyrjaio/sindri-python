@@ -12,5 +12,5 @@ from typing import Final
 class SindriInfo:
     """Package version metadata, updated by the release workflow."""
 
-    VERSION: Final[str] = "26.0.43"
-    VERSION_BUILD_DATE_TIME: Final[str] = "December 31 2026 13:27:13 MST"
+    VERSION: Final[str] = "26.0.44"
+    VERSION_BUILD_DATE_TIME: Final[str] = "January 1 2027 13:41:16 MST"
